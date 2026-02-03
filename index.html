@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المحاضرة الثانية: النسيج الظهاري - علم النسج العام</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>محتويات المحاضرة</h3>
+            <button id="closeSidebar"><i class="fas fa-times"></i></button>
+        </div>
+        <nav>
+            <a href="#intro">1. مقدمة النسج العام</a>
+            <a href="#epithelial-features">2. ميزات النسيج الظهاري</a>
+            <a href="#classification">3. تصنيف الظهارات</a>
+            <a href="#simple-epithelia">4. الظهارات البسيطة</a>
+            <a href="#stratified-epithelia">5. الظهارات المطبقة</a>
+            <a href="#special-types">6. ظهارات خاصة</a>
+            <a href="#biology">7. بيولوجيا الظهارة</a>
+            <a href="#junctions">8. الاتصالات الخلوية</a>
+            <a href="#basement">9. الغشاء القاعدي</a>
+            <a href="#terminology">10. مصطلحات وأرقام</a>
+        </nav>
+    </aside>
+
+    <button class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></button>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>جامعة حمص - كلية الطب البشري</h1>
+                <h2>علم النسج العام (General Histology)</h2>
+                <h3>المحاضرة الثانية: النسيج الظهاري (Epithelial Tissue)</h3>
+                <p class="subtitle"><i class="fas fa-user-md"></i> الدكتور رحيل الاحمد</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="intro" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-shapes"></i>
+                <h2>مقدمة في علم النسج العام</h2>
+            </div>
+            <p>يتكون الجسم من ثلاثة عناصر أساسية: <strong>الخلايا</strong>، <strong>المواد بين الخلوية</strong>، و<strong>السوائل</strong>.</p>
+            
+            <div class="concept-map-box">
+                <h4>الوريقات الجنينية (Embryonic Layers)</h4>
+                <div class="tree">
+                    <ul>
+                        <li>
+                            <span>الوريقات الجنينية الثلاث</span>
+                            <ul>
+                                <li>
+                                    <span class="node-blue">الأديم الظاهر (Ectoderm)</span>
+                                    <small>يغطي الجسم ويعطي الجهاز العصبي</small>
+                                </li>
+                                <li>
+                                    <span class="node-red">الأديم المتوسط (Mesoderm)</span>
+                                    <small>يتواجد بين الوريقتين</small>
+                                </li>
+                                <li>
+                                    <span class="node-green">الأديم الباطن (Endoderm)</span>
+                                    <small>يعطي الأنبوب الهضمي</small>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4><i class="fas fa-layer-group"></i> الأنسجة الأولية الأربعة</h4>
+                <p>جميع أعضاء الجسم تتكون من تداخل هذه الأنسجة الأربعة:</p>
+                <div class="grid-4">
+                    <div class="card-mini">1. النسيج الظهاري (Epithelial)</div>
+                    <div class="card-mini">2. النسيج الضام (Connective)</div>
+                    <div class="card-mini">3. النسيج العضلي (Muscular)</div>
+                    <div class="card-mini">4. النسيج العصبي (Nervous)</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="epithelial-features" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-microscope"></i>
+                <h2>ميزات النسيج الظهاري</h2>
+            </div>
+            <ul class="feature-list">
+                <li><i class="fas fa-check-circle"></i> <strong>الخلوية:</strong> يتكون بشكل أساسي من خلايا متراصة بدقة مع قليل جداً من المواد الخلالية والسوائل.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>الاستناد:</strong> تستند الخلايا على صفيحة قاعدية (Lamina basalis) تفصلها عن النسيج الضام.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>التغذية:</strong> لا يحتوي على أوعية دموية أو لمفية (Avascular). يتغذى بالانتشار من النسيج الضام المجاور.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>التعصيب:</strong> تخترقه ألياف عصبية صغيرة.</li>
+                <li><i class="fas fa-check-circle"></i> <strong>الأشكال:</strong> يغطي السطوح (ظهارات ساترة) أو يشكل كتل (غدد).</li>
+            </ul>
+        </section>
+
+        <section id="classification" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-sitemap"></i>
+                <h2>تصنيف الظهارات الساترة (Covering Epithelia)</h2>
+            </div>
+            <div class="concept-map-box">
+                <div class="tree vertical-tree">
+                    <ul>
+                        <li>
+                            <span class="root-node">الظهارات الساترة</span>
+                            <ul>
+                                <li>
+                                    <span class="branch-node">ظهارات بسيطة (Simple)</span>
+                                    <small>طبقة خلوية واحدة</small>
+                                    <ul>
+                                        <li>حرشفية بسيطة</li>
+                                        <li>مكعبة بسيطة</li>
+                                        <li>عمودية بسيطة</li>
+                                        <li>مطبقة كاذبة</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <span class="branch-node">ظهارات مطبقة (Stratified)</span>
+                                    <small>عدة طبقات خلوية</small>
+                                    <ul>
+                                        <li>حرشفية مطبقة</li>
+                                        <li>مكعبة مطبقة</li>
+                                        <li>عمودية مطبقة</li>
+                                        <li>انتقالية (بوليّة)</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="simple-epithelia" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-th-large"></i>
+                <h2>أولاً: الظهارات البسيطة (Simple Epithelia)</h2>
+            </div>
+            
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>النوع</th>
+                            <th>شكل الخلية والنواة</th>
+                            <th>أماكن التواجد (أمثلة)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>الظهارة الحرشفية البسيطة</strong><br>(Simple Squamous)</td>
+                            <td>خلايا مسطحة (عرض > ارتفاع)، نوى بيضاوية مسطحة. تبدو كحجر الرصيف.</td>
+                            <td>
+                                <ul>
+                                    <li>بطانة الأوعية (Endothelium)</li>
+                                    <li>الأغشية المصلية (Mesothelium: الجنب، الصفاق، التامور)</li>
+                                    <li>الأسناخ الرئوية</li>
+                                    <li>محفظة بومان (الوريقة الجدارية)</li>
+                                    <li>عرى هنلي</li>
+                                    <li>الأذن الداخلية والوسطى</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>الظهارة المكعبة البسيطة</strong><br>(Simple Cuboidal)</td>
+                            <td>مربعة في المقطع (طول = عرض)، نوى كروية مركزية.</td>
+                            <td>
+                                <ul>
+                                    <li>الأقنية المفرغة للغدد اللعابية</li>
+                                    <li>جريبات الغدة الدرقية</li>
+                                    <li>الأنابيب البولية في الكلية</li>
+                                    <li>سطح المبيض</li>
+                                    <li>الضفائر المشيمية</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>الظهارة العمودية البسيطة</strong><br>(Simple Columnar)</td>
+                            <td>خلايا طويلة (ارتفاع > عرض)، نوى بيضاوية في الثلث القاعدي.</td>
+                            <td>تصنف إلى 3 نماذج (انظر التفصيل أدناه)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="sub-section">
+                <h3><i class="fas fa-list-ol"></i> نماذج الظهارة العمودية البسيطة</h3>
+                <div class="cards-container">
+                    <div class="info-card">
+                        <div class="icon-header"><i class="fas fa-wind"></i></div>
+                        <h4>1. المهدبة (Ciliated)</h4>
+                        <p>السطح مغطى بأهداب.</p>
+                        <strong>الموقع:</strong>
+                        <ul>
+                            <li>الرحم والبوقين (نقل البيضة)</li>
+                            <li>القصبات الصغيرة (الثالثية)</li>
+                            <li>القناة السيسائية للنخاع الشوكي</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon-header"><i class="fas fa-align-justify"></i></div>
+                        <h4>2. ذات الطبق (Striated Plateau)</h4>
+                        <p>تحوي زغيبات دقيقة (Microvilli) لزيادة سطح الامتصاص.</p>
+                        <strong>الموقع:</strong>
+                        <ul>
+                            <li>الأمعاء الدقيقة والغليظة</li>
+                            <li>النبيب المعوج القريب بالكلية (حافة فرشاة)</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon-header"><i class="fas fa-square"></i></div>
+                        <h4>3. غير المهدبة (Non-ciliated)</h4>
+                        <p>تتميز بقطب مخاطي مغلق (إفرازية).</p>
+                        <strong>الموقع:</strong>
+                        <ul>
+                            <li>المعدة</li>
+                            <li>المرارة</li>
+                            <li>الأقنية الكبيرة للغدد</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3><i class="fas fa-random"></i> 4. الظهارة المطبقة الكاذبة (Pseudostratified)</h3>
+                <p>جميع الخلايا تستند على الغشاء القاعدي، لكن ليس كلها تصل للسطح. تظهر النوى في مستويات مختلفة مما يوحي بالتطبق.</p>
+                <div class="concept-map-box">
+                    <div class="tree">
+                        <ul>
+                            <li>
+                                <span>أنواع المطبقة الكاذبة</span>
+                                <ul>
+                                    <li>
+                                        <span>مهدبة (Ciliated)</span>
+                                        <small>الرغامي، القصبات، الحنجرة، التجويف الأنفي</small>
+                                    </li>
+                                    <li>
+                                        <span>غير مهدبة (Non-ciliated)</span>
+                                        <small>المنطقة الشمية، أقنية الغدد اللعابية الكبيرة</small>
+                                    </li>
+                                    <li>
+                                        <span>بأهداب مجسمة (Stereocilia)</span>
+                                        <small>البربخ، قناة الأسهر</small>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stratified-epithelia" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-layer-group"></i>
+                <h2>ثانياً: الظهارات المطبقة (Stratified Epithelia)</h2>
+            </div>
+            <p>توجد في الأماكن المعرضة للاحتكاك والصدمات. تصنف حسب شكل الطبقة السطحية.</p>
+
+            <div class="sub-section">
+                <h3>1. الظهارة الحرشفية المطبقة (Malpighian)</h3>
+                <p>تقسم إلى نوعين: متقرنة (جلد) وغير متقرنة.</p>
+                
+                <div class="accordion-item">
+                    <h4><i class="fas fa-hand-holding-medical"></i> طبقات البشرة (الظهارة المتقرنة) - من العمق للسطح</h4>
+                    <div class="steps-container">
+                        <div class="step">
+                            <div class="step-num">1</div>
+                            <div class="step-content">
+                                <strong>الطبقة القاعدية (Stratum Basale):</strong>
+                                <br>طبقة واحدة، خلايا مكعبة/عمودية، تستند على الغشاء القاعدي، تحتوي خيوط موترة، تنقسم باستمرار (الطبقة المولدة Germinative) لتعويض الخلايا، تحوي ميلانين.
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-num">2</div>
+                            <div class="step-content">
+                                <strong>الطبقة الشائكة (Stratum Spinosum):</strong>
+                                <br>خلايا مضلعة (طبقة مالبيكي)، ترتبط بأشواك شولتز (Schultze spines) وهي جسيمات رابطة. تسمى البشرة المخاطية.
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-num">3</div>
+                            <div class="step-content">
+                                <strong>الطبقة الحبيبية (Stratum Granulosum):</strong>
+                                <br>تحوي حبيبات القراتين الشفاف (Keratohyaline)، يبدأ فيها تنكس النوى.
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-num">4</div>
+                            <div class="step-content">
+                                <strong>الطبقة الشفافة (Stratum Lucidum):</strong>
+                                <br>تفقد النوى، تحوي مادة الإليدين (Eleidine)، توجد بوضوح في الجلد السميك (راحة اليد وأخمص القدم).
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-num">5</div>
+                            <div class="step-content">
+                                <strong>الطبقة القرنية (Stratum Corneum):</strong>
+                                <br>خلايا ميتة متوسفة، مملوءة بالكيراتين، لا نوى. سميكة في مناطق الاحتكاك.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-box">
+                    <h4>الظهارة الحرشفية المطبقة غير المتقرنة</h4>
+                    <p>تشبه المتقرنة لكنها <strong>لا تحوي</strong> طبقة قرنية ولا حبيبية ولا شفافة. الخلايا السطحية حية وتحوي نوى.</p>
+                    <p><strong>الموقع:</strong> جوف الفم، المري، المهبل، القرنية، الملتحمة.</p>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div class="info-card">
+                    <h4>المكعبة المطبقة</h4>
+                    <p>نادرة جداً.</p>
+                    <strong>الموقع:</strong> أقنية الغدد العرقية.
+                </div>
+                <div class="info-card">
+                    <h4>العمودية المطبقة</h4>
+                    <p>نادرة. الخلايا السطحية عمودية والقاعدية غير منتظمة.</p>
+                    <strong>الموقع:</strong> ملتحمة العين، بعض الأقنية الكبيرة للغدد اللعابية، الإحليل الذكري.
+                </div>
+                <div class="info-card highlighted">
+                    <h4>الظهارة الانتقالية (البولية) Urothelium</h4>
+                    <p>خاصة بالمجاري البولية، تتميز بالمرونة (القابلية للتمدد).</p>
+                    <strong>الخلايا السطحية:</strong> كبيرة، مظلية (Umbrella cells)، قد تكون ثنائية النوى، تغطي عدة خلايا تحتها.
+                    <br><strong>الموقع:</strong> الحويضة، الحالب، المثانة.
+                </div>
+            </div>
+        </section>
+
+        <section id="special-types" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-star"></i>
+                <h2>أنماط خاصة من الظهارات</h2>
+            </div>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>النوع</th>
+                        <th>الوصف والوظيفة</th>
+                        <th>الموقع</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>الظهارة الصباغية</strong><br>(Pigment Epithelium)</td>
+                        <td>خلايا غنية بحبيبات الميلانين.</td>
+                        <td>شبكية العين.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>الظهارة المنوية</strong><br>(Seminiferous)</td>
+                        <td>معقدة، تحوي خلايا داعمة (سرتولي) وخلايا مولدة للنطاف بمراحل مختلفة.</td>
+                        <td>الأنابيب المنوية في الخصية.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>الظهارة العصبية الحسية</strong><br>(Neurosensory)</td>
+                        <td>خلايا ظهارية تخصصت كوظيفة حسية.</td>
+                        <td>
+                            <ul>
+                                <li><strong>البراعم الذوقية:</strong> اللسان.</li>
+                                <li><strong>السمعية/التوازنية:</strong> الأذن الداخلية (عضو كورتي).</li>
+                                <li><strong>الشمية:</strong> الأنف (خلايا ثنائية القطب).</li>
+                                <li><strong>الضوئية:</strong> الشبكية (عصي ومخاريط).</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>الوريقة الحشوية لمحفظة بومان</strong></td>
+                        <td>خلايا ذات استطالات (خلايا رجلاء Podocytes) لها استطالات أولية وثانوية (Pedicels).</td>
+                        <td>الكلية (الكبيبة).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="biology" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-dna"></i>
+                <h2>بيولوجيا الظهارة</h2>
+            </div>
+            
+            <div class="flex-container">
+                <div class="concept-box">
+                    <h4>الاستقطاب (Polarity)</h4>
+                    <p>تختلف وظيفة وبنية القطب القمي (المواجه لللمعة) عن القطب القاعدي (المستند للصفيحة).</p>
+                </div>
+                <div class="concept-box">
+                    <h4>التجدد (Renewal)</h4>
+                    <p>يتم عبر الخلايا الجذعية (Stem cells) في الطبقة القاعدية.</p>
+                    <ul>
+                        <li><strong>سريع:</strong> الأمعاء (كل بضعة أيام).</li>
+                        <li><strong>بطيء:</strong> الكبد والبنكرياس.</li>
+                    </ul>
+                </div>
+                <div class="concept-box warning">
+                    <h4>الحؤول (Metaplasia)</h4>
+                    <p>تحول نوع ظهاري إلى آخر تحت تأثير تخريش مزمن.</p>
+                    <p><strong>مثال:</strong> تحول ظهارة القصبات (مطبقة كاذبة) عند المدخنين إلى ظهارة حرشفية مطبقة (فقدان الأهداب -> تراكم المخاط -> التهاب).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="junctions" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-link"></i>
+                <h2>الوسائل الموحدة للخلايا (Cellular Junctions)</h2>
+            </div>
+            <p>تضمن تماسك الظهارة وتواصلها.</p>
+
+            <table class="data-table comparison-table">
+                <thead>
+                    <tr>
+                        <th>نوع الاتصال</th>
+                        <th>الاسم اللاتيني</th>
+                        <th>الوظيفة والميزات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>الوصل المحكم (السد)</strong></td>
+                        <td>Zonula Occludens (Tight Junction)</td>
+                        <td>
+                            <ul>
+                                <li>طوق حول القمة.</li>
+                                <li>إغلاق محكم للمسافات (يمنع المرور).</li>
+                                <li>يظهر بشكل خيوط إغلاق.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>الوصل الملتصق</strong></td>
+                        <td>Zonula Adherens (Intermediate)</td>
+                        <td>
+                            <ul>
+                                <li>تحت الوصل المحكم.</li>
+                                <li>تركيز لخيوط الأكتين.</li>
+                                <li>يربط الخلايا ميكانيكياً.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>الجسيم الرابط</strong></td>
+                        <td>Desmosome (Macula Adherens)</td>
+                        <td>
+                            <ul>
+                                <li>بقعة لحام قوية ("زر").</li>
+                                <li>يحوي صفائح كثيفة ترتبط بها خيوط متوسطة (Tonofilaments).</li>
+                                <li>شائع في البشرة (أشواك شولتز).</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>الوصل الفجوي</strong></td>
+                        <td>Gap Junction (Nexus)</td>
+                        <td>
+                            <ul>
+                                <li>قنوات اتصال (Connexons).</li>
+                                <li>يسمح بمرور الأيونات والجزيئات الصغيرة (اتصال كيميائي وكهربائي).</li>
+                                <li>مهم في العضلة القلبية.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>نصف الجسيم الرابط</strong></td>
+                        <td>Hemidesmosome</td>
+                        <td>
+                            <ul>
+                                <li>يربط الخلية الظهارية بالغشاء القاعدي بالأسفل.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="basement" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-border-style"></i>
+                <h2>الغشاء القاعدي (Basement Membrane)</h2>
+            </div>
+            <div class="info-box">
+                <p>يفصل الظهارة عن النسيج الضام. لا يظهر بوضوح بصبغة H&E العادية، لكن يظهر بصبغة <strong>P.A.S</strong> (لغناه بالسكريات).</p>
+                
+                <div class="concept-map-box">
+                    <h4>مكونات الغشاء القاعدي</h4>
+                    <div class="tree">
+                        <ul>
+                            <li>
+                                <span>الغشاء القاعدي</span>
+                                <ul>
+                                    <li>
+                                        <span>الصفيحة القاعدية (Lamina Basalis)</span>
+                                        <small>من نتاج الخلايا الظهارية (كولاجين IV، لامينين)</small>
+                                    </li>
+                                    <li>
+                                        <span>الصفيحة الشبكية (Lamina Reticularis)</span>
+                                        <small>من نتاج النسيج الضام (ألياف شبكية)</small>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <ul class="feature-list">
+                    <li><strong>السماكة:</strong> 80 - 350 نانومتر (بالمجهر الإلكتروني).</li>
+                    <li><strong>الوظيفة:</strong> دعم، فلترة (في الكلية)، توجيه هجرة الخلايا أثناء التجدد.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="terminology" class="section-card">
+            <div class="section-title">
+                <i class="fas fa-calculator"></i>
+                <h2>تجميعات: أرقام ومصطلحات هامة</h2>
+            </div>
+
+            <div class="grid-2">
+                <div class="table-container">
+                    <h4><i class="fas fa-sort-numeric-up"></i> أرقام في المحاضرة</h4>
+                    <table class="data-table small-table">
+                        <tr>
+                            <td>عدد الوريقات الجنينية</td>
+                            <td>3 (ظاهر، متوسط، باطن)</td>
+                        </tr>
+                        <tr>
+                            <td>عدد الأنسجة الأولية</td>
+                            <td>4 (ظهاري، ضام، عضلي، عصبي)</td>
+                        </tr>
+                        <tr>
+                            <td>عدد طبقات الظهارة البسيطة</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>عدد طبقات الظهارة الانتقالية (فارغة)</td>
+                            <td>3 - 7 طبقات</td>
+                        </tr>
+                        <tr>
+                            <td>عدد طبقات الظهارة الانتقالية (ممتلئة)</td>
+                            <td>2 - 3 طبقات</td>
+                        </tr>
+                        <tr>
+                            <td>سماكة الغشاء القاعدي</td>
+                            <td>80 - 350 nm</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="table-container">
+                    <h4><i class="fas fa-language"></i> مصطلحات إنجليزية هامة</h4>
+                    <table class="data-table small-table">
+                        <tr>
+                            <td>Squamous</td>
+                            <td>حرشفي</td>
+                        </tr>
+                        <tr>
+                            <td>Cuboidal</td>
+                            <td>مكعب</td>
+                        </tr>
+                        <tr>
+                            <td>Columnar</td>
+                            <td>عمودي</td>
+                        </tr>
+                        <tr>
+                            <td>Pseudostratified</td>
+                            <td>مطبق كاذب</td>
+                        </tr>
+                        <tr>
+                            <td>Goblet cells</td>
+                            <td>خلايا كأسية</td>
+                        </tr>
+                        <tr>
+                            <td>Microvilli</td>
+                            <td>زغيبات</td>
+                        </tr>
+                        <tr>
+                            <td>Cilia</td>
+                            <td>أهداب</td>
+                        </tr>
+                        <tr>
+                            <td>Stereocilia</td>
+                            <td>أهداب مجسمة</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>تم تنسيق المحاضرة: جامعة حمص - الدكتور رحيل الاحمد</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
